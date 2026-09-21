@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mon Portfolio | Développeur Web</title>
+
+    <!-- Police Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icônes Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER / NAVIGATION
+    ========================== -->
+    <header class="header">
+
+        <a href="#accueil" class="logo">
+            <span>KG</span>
+        </a>
+
+        <nav class="navbar" id="navbar">
+            <a href="#accueil" class="nav-link active">Accueil</a>
+            <a href="#apropos" class="nav-link">À propos</a>
+            <a href="#competences" class="nav-link">Compétences</a>
+            <a href="#projets" class="nav-link">Projets</a>
+            <a href="#parcours" class="nav-link">Parcours</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+
+            <!-- Bouton mode clair/sombre -->
+            <button class="theme-toggle" id="themeToggle" aria-label="Changer le thème">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <!-- Menu mobile -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- =========================
+             HERO
+        ========================== -->
+        <section class="hero section" id="accueil">
+
+            <div class="hero-content">
+
+                <p class="hero-small-title">
+                    Salut, je suis
+                </p>
+
+                <!-- MODIFIE TON NOM ICI -->
+                <h2>
+                    Ganietou <span>KONDI</span>
+                </h2>
+
+
+                <p class="hero-description">
+                    Etudiante en 3eme annee de develloppement web et mobile. Je cree des experience web moderne
+                    élégantes et performantes.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projets" class="btn btn-primary">
+                        Voir mes projets
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Me contacter
+                    </a>
+                </div>
+
+                <div class="social-links">
+
+                    <!-- MODIFIE LES LIENS -->
+                    <a href="https://github.com/ganietou-kondi" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a href="https://linkedin.com/in/ganiétou-k-8b4b06326" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- =========================
+             À PROPOS
+        ========================== -->
+        <section class="about section" id="apropos">
+
+            <div class="section-heading">
+                <p>Découvrez mon profil</p>
+                <h2>À propos de <span>moi</span></h2>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-image">
+                    <img src="KONDI_Ganietou.png"
+                        alt="Espace de travail">
+                </div>
+
+                <div class="about-content">
+
+                    <p>
+                        Etudiante en informatique des organisations à l'Institut de Formation au norme et technologies
+                        de l'informatique (IFNTI ) à Sokodé, Passionné par le développement web et l'analyse des données
+                        je suis avide de connaissances pour tout ce qui est en lien avec la tech et je donne tout pour
+                        évoluer dans ce domaine . J'aime bien l'écran noir, j'aime apprendre de nouvelles choses,
+                        relever des défis et travailler en équipe. Mon but est d'évoluer, de progresser, et de
+                        m'améliorer en ce qui me concerne et sur le cadre professionnel en combinant organisation et
+                        communication.
+                    </p>
+
+                    <div class="about-info">
+
+                        <div>
+                            <span>Nom</span>
+                            <strong>KONDI Ganietou</strong>
+                        </div>
+
+                        <div>
+                            <span>Email</span>
+                            <strong>ganietoukondi8@gmail.com</strong>
+                        </div>
+
+                        <div>
+                            <span>Localisation</span>
+                            <strong>Sokode, Togo</strong>
+                        </div>
+
+                        <div>
+                            <span>Disponibilité</span>
+                            <strong>Freelance</strong>
+                        </div>
+
+                    </div>
+
+                    <a href="#contact" class="btn btn-primary">
+                        Travaillons ensemble
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             COMPÉTENCES
+        ========================== -->
+        <section class="skills section" id="competences">
+
+            <div class="section-heading">
+                <p>Ce que je maîtrise</p>
+                <h2>Mes <span>compétences</span></h2>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-html5"></i>
+                    </div>
+                    <h3>HTML5</h3>
+                    <p>Structure moderne et sémantique des pages web.</p>
+
+                    <div class="skill-bar">
+                        <span style="width: 95%;"></span>
+                    </div>
+                    <small>95%</small>
+                </div>
+
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS3</h3>
+                    <p>Interfaces modernes, responsive et animations.</p>
+
+                    <div class="skill-bar">
+                        <span style="width: 90%;"></span>
+                    </div>
+                    <small>90%</small>
+                </div>
+
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-js"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p>Interactions, logique et fonctionnalités dynamiques.</p>
+
+                    <div class="skill-bar">
+                        <span style="width: 85%;"></span>
+                    </div>
+                    <small>85%</small>
+                </div>
+
+
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-python"></i>
+                    </div>
+                    <h3>Python</h3>
+                    <p>Langage polyvalent utilisé pour le web, l'automatisation et l'intelligence artificielle.</p>
+
+                    <div class="skill-bar">
+                        <span style="width: 80%;"></span>
+                    </div>
+                    <small>80%</small>
+                </div>
+
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-php"></i>
+                    </div>
+                    <h3>PHP</h3>
+                    <p>Langage côté serveur utilisé pour créer des applications et sites web dynamiques.</p>
+
+                    <div class="skill-bar">
+                        <span style="width: 80%;"></span>
+                    </div>
+                    <small>80%</small>
+                </div>
+
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-laravel"></i>
+                    </div>
+                    <h3>Laravel</h3>
+                    <p>Framework PHP permettant de développer des applications web modernes et structurées.</p>
+
+                    <div class="skill-bar">
+                        <span style="width: 80%;"></span>
+                    </div>
+                    <small>80%</small>
+                </div>
+
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>PostgreSQL</h3>
+                    <p>Système de gestion de base de données relationnelle puissant et open source.</p>
+
+                    <div class="skill-bar">
+                        <span style="width: 80%;"></span>
+                    </div>
+                    <small>80%</small>
+                </div>
+
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Langage C</h3>
+                    <p>Langage performant utilisé notamment pour les systèmes, logiciels et applications embarquées.</p>
+
+                    <div class="skill-bar">
+                        <span style="width: 80%;"></span>
+                    </div>
+                    <small>80%</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PROJETS
+        ========================== -->
+        <section class="projects section" id="projets">
+
+            <div class="section-heading">
+                <p>Mes travavaux </p>
+                <h2>Mes <span>projets</span></h2>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- PROJET 1 -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80"
+                            alt="Projet e-commerce">
+
+                        <div class="project-overlay">
+                            <a href="https://github.com/ganietou-kondi/site-e-commerce.git" aria-label="Voir le projet">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            E-commerce
+                        </span>
+
+                        <h3>Boutique en ligne</h3>
+
+                        <p>
+                            Une plateforme e-commerce moderne pour vendre
+                            des produits en ligne.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJET 2 -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80"
+                            alt="Projet entreprise">
+
+                        <div class="project-overlay">
+                            <a href="#" aria-label="Voir le projet">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            Business
+                        </span>
+
+                        <h3>Site vitrine professionnel</h3>
+
+                        <p>
+                            Site web élégant destiné à présenter une
+                            entreprise et ses services.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJET 3 -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img src="ordure.png" alt="ordure">
+
+                        <div class="project-overlay">
+                            <a href="#" aria-label="Voir le projet">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            Application Web
+                        </span>
+
+                        <h3>Gestion d'ordure</h3>
+
+                        <p>
+                            Gestion des clients, tournees, rammassage
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Laravel</span>
+                            <span>JS</span>
+                            <span>Tailwind CSS</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJET 4 -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img src="formulaire.png" alt="formulaire">
+
+                        <div class="project-overlay">
+                            <a href="https://github.com/ganietou-kondi/FORMULAIRE-MultieEtapes.git" aria-label="Visiter le github">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            Formulaire multietapes
+                        </span>
+
+                        <h3>Un formulaire multietapes</h3>
+
+                        <p>
+                            Un formulaire multietapes fait en JavaScript
+                        </p>
+
+                        <div class="project-tags">
+                            <span>JS</span>
+                            <span>Css</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                 <!-- PROJET 5 -->
+                <article class="project-card">
+
+                    <div class="project-image">
+                        <img src="chat.png" alt="chat">
+
+                        <div class="project-overlay">
+                            <a href="https://github.com/ganietou-kondi/Jeux_video_python.git" aria-label="Visiter le github">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            Jeux Video
+                        </span>
+
+                        <h3>Jeux Video</h3>
+
+                        <p>
+                            Jeux Video
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Python</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PARCOURS
+        ========================== -->
+        <section class="timeline-section section" id="parcours">
+
+            <div class="section-heading">
+                <p>Mon parcours</p>
+                <h2>Mon <span>parcours</span></h2>
+            </div>
+
+            <div class="timeline">
+
+                <!-- 3ème année -->
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-date">
+                        2026 - 2027
+                    </div>
+
+                    <div class="timeline-content">
+                        <h3>3ème année en Développement Informatique</h3>
+                        <h4>Formation en développement</h4>
+
+                        <p>
+                            Poursuite de ma formation en développement informatique
+                            avec un approfondissement de mes compétences en
+                            développement web, programmation, bases de données
+                            et conception d'applications.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- 2ème année -->
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-date">
+                        2025 - 2026
+                    </div>
+
+                    <div class="timeline-content">
+                        <h3>2ème année en Développement Informatique</h3>
+                        <h4>Formation en développement</h4>
+
+                        <p>
+                            Approfondissement de mes connaissances en programmation,
+                            développement web, bases de données et conception
+                            d'applications à travers différents projets pratiques.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- 1ère année -->
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-date">
+                        2024 - 2025
+                    </div>
+
+                    <div class="timeline-content">
+                        <h3>1ère année en Développement Informatique</h3>
+                        <h4>Début de ma formation</h4>
+
+                        <p>
+                            Découverte et apprentissage des fondamentaux de la
+                            programmation, du développement web, de l'algorithmique
+                            et des bases de données.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        
+
+
+        <!-- =========================
+             CONTACT
+        ========================== -->
+        <section class="contact section" id="contact">
+
+            <div class="section-heading">
+                <p>Parlons de votre projet</p>
+                <h2>Me <span>contacter</span></h2>
+            </div>
+
+            <div class="contact-grid">
+
+                <div class="contact-info">
+
+                    <h3>
+                        Vous avez un projet ?
+                    </h3>
+
+                    <p>
+                        N'hésitez pas à me contacter. Je serais heureux
+                        d'échanger avec vous concernant votre projet.
+                    </p>
+
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+
+                        <div>
+                            <span>Email</span>
+                            <strong>ganietoukondi8@gmail.com</strong>
+                        </div>
+                    </div>
+
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+
+                        <div>
+                            <span>Téléphone</span>
+                            <strong>+228 97 40 63 87</strong>
+                        </div>
+                    </div>
+
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+
+                        <div>
+                            <span>Localisation</span>
+                            <strong>Sokode, Togo</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <form class="contact-form" id="contactForm">
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="name">Nom</label>
+                            <input type="text" id="name" placeholder="Votre nom" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="votre@email.com" required>
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="subject">
+                            Sujet
+                        </label>
+
+                        <input type="text" id="subject" placeholder="Sujet de votre message" required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="message">
+                            Message
+                        </label>
+
+                        <textarea id="message" rows="7" placeholder="Écrivez votre message..." required></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="btn btn-primary">
+
+                        Envoyer le message
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+                    </button>
+
+                    <p class="form-message" id="formMessage"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <a href="#accueil" class="logo">
+                <span>KG</span>
+            </a>
+
+            <p>
+                © 2026 Ganietou KONDI. Tous droits réservés.
+            </p>
+
+            <div class="footer-socials">
+
+                <a href="https://github.com/ganietou-kondi">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="https://linkedin.com/in/ganiétou-k-8b4b06326">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bouton retour en haut -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+
+    <!-- JavaScript -->
+    <script src="portfolio.js"></script>
+
+</body>
+
+</html>
