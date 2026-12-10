@@ -1,9 +1,7 @@
-# Généré par cicd-setup (stack Node.js). Modifiable : ce fichier n'est jamais réécrit.
-FROM node:20-alpine
-WORKDIR /app
-COPY package*.json ./
-RUN npm install --omit=dev --no-audit --no-fund
-COPY . .
+# Image du site portfolio statique servie par nginx.
+FROM nginx:alpine
+COPY nginx.conf.template /etc/nginx/templates/default.conf.template
+COPY index.html portfolio.css portfolio.js /usr/share/nginx/html/
+COPY KONDI_Ganietou.png chat.png code.webp formulaire.png img.png ordure.png /usr/share/nginx/html/
 ENV PORT=3000
 EXPOSE 3000
-CMD ["npm", "start"]
